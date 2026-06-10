@@ -8,6 +8,7 @@ import TrafficFlowChart from '../components/charts/TrafficFlowChart';
 import VehicleDistributionChart from '../components/charts/VehicleDistributionChart';
 import PeakHoursChart from '../components/charts/PeakHoursChart';
 import { analyticsAPI } from '../lib/api';
+import AdvancedAnalytics from './AdvancedAnalytics';
 
 interface Location {
   location_id: string;
@@ -609,6 +610,9 @@ export default function Analytics() {
           )}
         </div>
       )}
+
+      {/* Advanced City Intelligence Panel */}
+      <AdvancedAnalytics />
 
       {/* Clear History Modal */}
       {showClearModal && (

@@ -7,30 +7,45 @@ import Analytics from './pages/Analytics';
 import Emergency from './pages/Emergency';
 import Settings from './pages/Settings';
 import CameraManagement from './pages/CameraManagement';
+import MapView from './pages/MapView';
+import AIInnovation from './pages/AIInnovation';
+import Integrations from './pages/Integrations';
 
 function App() {
   const [activePage, setActivePage] = useState('dashboard');
 
-  const pageConfig = {
+  const pageConfig: Record<string, { title: string; subtitle: string }> = {
     dashboard: {
       title: 'Live Intersection Monitor',
       subtitle: '4-way real-time traffic monitoring and intelligent signal control',
+    },
+    map: {
+      title: '🗺️ City Traffic Map',
+      subtitle: 'Live congestion heatmap, incident pins, signal network & ML-predicted traffic forecasting',
+    },
+    ai: {
+      title: '🤖 AI & Innovation',
+      subtitle: 'Adaptive signals, emergency preemption, wrong-way detection & plate anomaly flagging',
     },
     live: {
       title: 'Video Analysis',
       subtitle: 'Upload and process traffic videos',
     },
     cameras: {
-      title: 'Camera Management',
-      subtitle: 'Manage traffic cameras and live streams',
+      title: '🎥 Camera Management',
+      subtitle: 'PTZ control, night mode, 360° stitching & object classification',
     },
     analytics: {
-      title: 'Analytics',
-      subtitle: 'Traffic patterns and insights',
+      title: '📊 Analytics',
+      subtitle: 'Traffic fingerprints, CO₂ estimator, dwell time & origin-destination flow diagrams',
     },
     emergency: {
-      title: 'Emergency Management',
-      subtitle: 'Emergency vehicle priority system',
+      title: '🚨 Emergency & Safety',
+      subtitle: 'Severity-tiered alerts, dispatch suggestions & camera blackout failover',
+    },
+    integrations: {
+      title: '🌐 Integrations',
+      subtitle: 'Weather-aware signals, V2I readiness, transit priority & municipal ERP sync',
     },
     settings: {
       title: 'Settings',
@@ -42,6 +57,10 @@ function App() {
     switch (activePage) {
       case 'dashboard':
         return <DashboardPage />;
+      case 'map':
+        return <MapView />;
+      case 'ai':
+        return <AIInnovation />;
       case 'live':
         return <LiveMonitoring />;
       case 'cameras':
@@ -50,6 +69,8 @@ function App() {
         return <Analytics />;
       case 'emergency':
         return <Emergency />;
+      case 'integrations':
+        return <Integrations />;
       case 'settings':
         return <Settings />;
       default:
@@ -57,7 +78,7 @@ function App() {
     }
   };
 
-  const currentPage = pageConfig[activePage as keyof typeof pageConfig];
+  const currentPage = pageConfig[activePage] || pageConfig['dashboard'];
 
   return (
     <div className="min-h-screen animated-gradient">
@@ -77,4 +98,3 @@ function App() {
 }
 
 export default App;
-
