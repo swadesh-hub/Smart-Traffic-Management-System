@@ -372,12 +372,15 @@ smart-traffic-monitoring/
 └── PROJECT_REPORT.md           # Detailed documentation
 ```
 
-## 🎓 Academic Documentation
+## 🎓 Academic & Engineering Documentation
 
-For detailed academic documentation, see:
-- **[PROJECT_REPORT.md](PROJECT_REPORT.md)** - Comprehensive 30,000+ word report
-- **[INSTALL.md](INSTALL.md)** - Detailed installation guide
-- **[HOW_TO_RUN_WITH_VIDEO.md](HOW_TO_RUN_WITH_VIDEO.md)** - Video processing guide
+For detailed academic and project management documentation, see:
+- 📖 **[PROJECT_REPORT.md](PROJECT_REPORT.md)** - Comprehensive 30,000+ word academic project report
+- ⚙️ **[INSTALL.md](INSTALL.md)** - Detailed system installation guide
+- 🎥 **[HOW_TO_RUN_WITH_VIDEO.md](HOW_TO_RUN_WITH_VIDEO.md)** - Detailed guide for running with custom video streams
+- 🌿 **[BRANCH_MANAGEMENT.md](BRANCH_MANAGEMENT.md)** - Git branching strategy, naming rules, and Git Flow policy
+- 📋 **[ISSUE_TRACKING.md](ISSUE_TRACKING.md)** - Issue lifecycle, labeling taxonomy, and developer bug log
+- 🤝 **[CONTRIBUTING.md](CONTRIBUTING.md)** - PEP8 coding standards, modularity guidelines, and contribution workflow
 
 ## 🚀 GitHub Push Instructions
 
